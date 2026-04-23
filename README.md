@@ -93,8 +93,9 @@
 <body>
 
 <header>
-    <h1>Welcome to My Website</h1>
-    <p>This is my first HTML site</p>
+    <h1>SCIENCE, TECHNOLOGY, AND SOCIETY</h1>
+    <p>presentation by: Buzon, James Ivan
+    </p>
     <button class="toggle-btn" onclick="toggleDarkMode()">🌙</button>
 </header>
 
@@ -105,18 +106,26 @@
 </nav>
 
 <div class="container">
-    <h2>Home</h2>
-    <p>This is the main content of your website.</p>
+    <h1>STS?</h1>
+    
+    </p>Science, Technology, and Society (STS) is an interdisciplinary field that examines how scientific research and technological innovation interact with social, cultural, political, and economic forces. It asks two main questions: How does society shape science and technology, and how do science and technology shape society?<br><br>    
 
-    <h2>About</h2>
-    <p>Write something about yourself here.</p>
+Modern biotechnology is one of the clearest STS battlegrounds. Technologies like gene therapy and GMOs promise to solve human problems — curing disease, ending hunger — but they also raise questions about risk, access, ethics, and control.<br><br></p>
+   
+    <h2>GMO</h2>
+    
+    <p>•Geneticaly Modified Organisms, Anyplant ,animal, microorganism,or other organism whose genetic makeup has been modified using recombinant DNA methods(alsocalled genesplicing,gene modification,or transgenic technology.</p>
+    <img src="image1.jpg" width="300">
+    <h2>CLONING</h2>
+    <p>•Asexual reproduction of an organism using parent cell through genetic engineering. In 1996, the first-ever cloned animal, Dolly the Sheep, was born.<br><br>•Inessence,sincea clone has the exact genetic makeup as the original, a copied material is a replica.</p>
+<img src="image2.jpg" width="300">
+    <h2>Conclusion</h2>
+    <p>Summarize your topic here.</p>
 
-    <h2>Contact</h2>
-    <p>Email: your@email.com</p>
 </div>
 
 <footer>
-    <p>© 2026 My Website</p>
+    <p>© 2026 Buzon, James ivan website</p>
 </footer>
 
 <script>
